@@ -47,7 +47,7 @@ const Contact = () => {
     }
 
     try {
-      const formData = new FormData();
+      const formData = new URLSearchParams();
       formData.append("name", data.name);
       formData.append("email", data.email);
       formData.append("location", data.location);
@@ -103,7 +103,7 @@ const Contact = () => {
           {/* 4. Heading Section */}
           <div className="text-center mb-10 md:mb-16">
             <h2 className="text-[#0A235C] text-4xl md:text-7xl font-serif leading-[1.0] tracking-tighter">
-              Let's <span className="italic font-light">smash</span> together
+              Let's <span className="italic font-light text-brand-red">smash</span> together
             </h2>
             <p className="text-[#0A235C] mt-4 md:mt-7 font-semibold tracking-[0.15em] text-[10px] md:text-sm uppercase opacity-90">
               Fresh Ingredients. Your Taste. Our Craft.
@@ -123,7 +123,7 @@ const Contact = () => {
                   type="text"
                   placeholder="Your Name"
                   {...register("name")}
-                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-[#0A235C]"
+                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-brand-red"
                 />
                 {errors.name && <p className="text-red-500 text-xs mt-1 ml-1">{errors.name.message}</p>}
               </div>
@@ -133,7 +133,7 @@ const Contact = () => {
                   type="email"
                   placeholder="Your Mail"
                   {...register("email")}
-                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-[#0A235C]"
+                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-brand-red"
                 />
                 {errors.email && <p className="text-red-500 text-xs mt-1 ml-1">{errors.email.message}</p>}
               </div>
@@ -147,7 +147,7 @@ const Contact = () => {
                   type="text"
                   placeholder="Your Location"
                   {...register("location")}
-                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-[#0A235C]"
+                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-brand-red"
                 />
                 {errors.location && <p className="text-red-500 text-xs mt-1 ml-1">{errors.location.message}</p>}
               </div>
@@ -157,7 +157,7 @@ const Contact = () => {
                   type="tel"
                   placeholder="Your Number"
                   {...register("phone")}
-                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-[#0A235C]"
+                  className="bg-[#e4ddddc6] p-3 md:p-4 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 transition-all focus:ring-1 focus:ring-brand-red"
                 />
                 {errors.phone && <p className="text-red-500 text-xs mt-1 ml-1">{errors.phone.message}</p>}
               </div>
@@ -170,7 +170,7 @@ const Contact = () => {
                 rows={isMobile ? "4" : "6"}
                 placeholder="Type Your Message"
                 {...register("message")}
-                className="bg-[#e4ddddc6] p-4 md:p-5 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 resize-none transition-all focus:ring-1 focus:ring-[#0A235C]"
+                className="bg-[#e4ddddc6] p-4 md:p-5 rounded-md outline-none text-[#0A235C] placeholder:text-gray-500/60 resize-none transition-all focus:ring-1 focus:ring-brand-red"
               />
               {errors.message && <p className="text-red-500 text-xs mt-1 ml-1">{errors.message.message}</p>}
             </div>
@@ -180,7 +180,7 @@ const Contact = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-[#0A235C] text-white font-bold py-4 md:py-5 rounded-md hover:bg-[#081d4a] transition-colors shadow-lg active:scale-[0.98] disabled:opacity-70 disabled:cursor-not-allowed"
+                className="w-full bg-brand-red text-white font-bold py-4 md:py-5 rounded-md hover:bg-[#9e1015] hover:shadow-[4px_4px_0_0_#ffcb03] hover:-translate-y-[1px] transition-all shadow-md disabled:opacity-70 disabled:cursor-not-allowed active:scale-[0.98]"
               >
                 {isSubmitting ? "Sending..." : "Submit Inquiry"}
               </button>

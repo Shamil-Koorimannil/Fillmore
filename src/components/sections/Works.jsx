@@ -58,7 +58,7 @@ const Works = () => {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-5xl md:text-7xl lg:text-8xl font-serif text-navy leading-[1.0] tracking-tighter">
-            Our <span className="italic font-light">Products</span>
+            Our <span className="italic font-light text-brand-red">Products</span>
           </h2>
           <p className="mt-6 text-navy/60 font-medium tracking-wide uppercase text-sm">
             Swipe to explore our menu
@@ -77,14 +77,14 @@ const Works = () => {
                       alt={product.name}
                       className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110"
                     />
-                    <h3 className="text-3xl md:text-4xl font-serif text-navy mt-8 tracking-wide font-bold">
+                    <h3 className="text-3xl md:text-4xl font-serif text-navy mt-8 tracking-wide font-bold group-hover:text-brand-red transition-colors duration-200">
                       {product.name}
                     </h3>
                   </div>
 
                   {/* Right Column: Contents */}
                   <div className="w-full md:w-1/2 flex flex-col justify-center text-center md:text-left">
-                    <div className="w-12 h-1 bg-navy/20 mb-6 mx-auto md:mx-0"></div>
+                    <div className="w-12 h-1 bg-brand-yellow mb-6 mx-auto md:mx-0"></div>
                     <h4 className="text-xl font-bold text-navy mb-4 tracking-widest uppercase text-sm opacity-50">
                       Contents
                     </h4>

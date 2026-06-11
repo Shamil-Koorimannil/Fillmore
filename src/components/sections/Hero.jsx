@@ -99,22 +99,21 @@ const Hero = () => {
       {/* Center Typography & Floating "lets brew" Button */}
       <div className="absolute top-[18%] md:top-[15%] left-0 right-0 flex flex-col items-center px-4 z-20 pointer-events-auto">
         <h1 className="max-w-[95%] md:max-w-[74%] text-[1.95rem] md:text-[3.3rem] lg:text-[4.2rem] font-sans font-normal text-navy text-center tracking-tight leading-[1.08]">
-          Smash Into <span className="font-serif italic font-normal lowercase tracking-normal">real</span> Flavor <img src={burgerImg} alt="Burger" className="inline-block w-[1.1em] h-[1.1em] -translate-y-[0.1em] ml-1 drop-shadow-sm" />
+          Smash Into <span className="font-serif italic font-normal lowercase tracking-normal text-brand-red">real</span> Flavor <img src={burgerImg} alt="Burger" className="inline-block w-[1.1em] h-[1.1em] -translate-y-[0.1em] ml-1 drop-shadow-sm" />
         </h1>
         <p className="text-[0.98rem] md:text-[1.15rem] font-sans text-navy/80 font-medium text-center mt-4 tracking-tight max-w-xl leading-snug">
-          Start your own smash burger hotspot.Bring the smash burger obsession to your city, Own a brand people crave.
-
+          Start your own smash burger hotspot. Bring the smash burger obsession to your city. Own a brand people crave.
         </p>
 
         {/* Floating Button Assembly */}
         <div className="mt-6 md:mt-8 relative flex flex-col items-center group cursor-pointer z-30 pointer-events-auto">
           <svg width="40" height="20" viewBox="0 0 40 20" className="absolute top-[-18px] stroke-navy fill-none stroke-[3px] pointer-events-none">
             <path d="M0,20 L20,5 L40,20" strokeLinecap="round" strokeLinejoin="round" />
-            <circle cx="20" cy="5" r="4" className="fill-cream" />
+            <circle cx="20" cy="5" r="4" className="fill-brand-yellow stroke-brand-yellow" />
           </svg>
           <a
             href="#contact"
-            className="bg-navy text-cream px-6 py-2 rounded-full text-sm md:text-lg font-bold font-sans tracking-wide hover:-translate-y-[2px] transition-transform shadow-[4px_4px_0_0_rgba(0,36,104,0.1)]"
+            className="bg-brand-red text-cream px-6 py-2 rounded-full text-sm md:text-lg font-bold font-sans tracking-wide hover:-translate-y-[2px] transition-transform shadow-[4px_4px_0_0_#ffcb03] border-2 border-brand-red hover:border-brand-yellow duration-200"
           >
             Enquire Now!
           </a>

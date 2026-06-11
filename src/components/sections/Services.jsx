@@ -37,17 +37,17 @@ const Services = () => {
         {/* --- SECTION 1: USP --- */}
         <div className="text-center mb-16 md:mb-20">
           <h2 className="text-4xl md:text-5xl font-sans tracking-tight text-navy uppercase">
-            WHAT MAKES US <span className="font-serif italic font-light">DIFFERENT</span>
+            WHAT MAKES US <span className="font-serif italic font-light text-brand-red">DIFFERENT</span>
           </h2>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-8 mb-28">
           {conceptualServices.map((service, index) => (
-            <div key={index} className="flex flex-col items-center text-center">
+            <div key={index} className="group flex flex-col items-center text-center">
               <div className="text-navy flex-shrink-0 mb-6 md:mb-10 hover:-translate-y-2 transition-transform duration-300">
                 {service.icon}
               </div>
-              <h3 className="text-2xl md:text-4xl font-serif italic mb-4 tracking-tight text-navy">
+              <h3 className="text-2xl md:text-4xl font-serif italic mb-4 tracking-tight text-navy group-hover:text-brand-red transition-colors duration-200">
                 {service.title}
               </h3>
               <p className="text-base md:text-[1.1rem] font-sans text-navy/80 leading-relaxed font-light">
@@ -60,7 +60,7 @@ const Services = () => {
         {/* --- SECTION 2: EXPERIENCE --- */}
         <div className="text-center max-w-3xl mx-auto mb-8 md:mb-12 px-4">
           <h3 className="text-3xl md:text-5xl font-serif italic text-navy mb-6">
-            Signature <span className="font-light">Experience</span>
+            Signature <span className="font-light text-brand-yellow drop-shadow-[0_1px_0_rgba(0,36,104,0.15)]">Experience</span>
           </h3>
           <p className="text-lg md:text-xl text-navy/80 leading-relaxed font-light tracking-tight">
             At Fillmore, it’s an experience. Expect dripping sauces, melted cheese,

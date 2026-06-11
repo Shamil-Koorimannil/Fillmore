@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import fillmoreLogo from '../../assets/images/Fillmore logo.png';
+import fillmoreLogo from '../../assets/images/Fillmore logo.svg';
 
 const Navbar = () => {
   return (
@@ -17,7 +17,7 @@ const Navbar = () => {
             alt="Fillmore Logo"
             className="absolute -left-10 md:-left-14 -top-4 md:-top-8 w-16 h-16 md:w-24 md:h-24 object-contain drop-shadow-md"
           />
-          <span>Open Now!</span>
+          <span className="text-brand-red">Open Now!</span>
         </div>
       </Link>
     </nav>

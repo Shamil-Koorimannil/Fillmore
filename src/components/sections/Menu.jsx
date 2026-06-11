@@ -6,10 +6,10 @@ const menuServices = [
   {
     category: "Beef Burgers",
     items: [
-      { name: "Classic Beef Burger" },
+      { name: "Classic Beef Burger", badge: "BESTSELLER 🏆" },
       { name: "Beef Baconator Burger" },
       { name: "Smashed Ham Burger" },
-      { name: "Oklahoma Beef Burger" },
+      { name: "Oklahoma Beef Burger", badge: "POPULAR 🔥" },
       { name: "Mushroom Beef Burger" },
       { name: "Juicy Lucy Burger" }
     ]
@@ -18,8 +18,8 @@ const menuServices = [
     category: "Chicken Burgers",
     items: [
       { name: "Classic Chicken Burger" },
-      { name: "Chicken Sunny Side Up" },
-      { name: "Nashville Chicken Burger" },
+      { name: "Chicken Sunny Side Up", badge: "MUST TRY ✨" },
+      { name: "Nashville Chicken Burger", badge: "SPICY 🌶️" },
       { name: "Triple Cluck Burger" },
       { name: "Chick Lucy Burger" }
     ]
@@ -41,10 +41,10 @@ const Menu = () => {
               className="stroke-navy stroke-[0.3px] fill-none"
             >
               <path d="M3,2 Q1,50 3,98 Q50,99 97,98 Q99,50 97,2 Q50,1 3,2" />
-              <circle cx="5" cy="4" r="0.8" fill="currentColor" />
-              <circle cx="95" cy="4" r="0.8" fill="currentColor" />
-              <circle cx="5" cy="96" r="0.8" fill="currentColor" />
-              <circle cx="95" cy="96" r="0.8" fill="currentColor" />
+              <circle cx="5" cy="4" r="0.8" fill="#ba1319" />
+              <circle cx="95" cy="4" r="0.8" fill="#ffcb03" />
+              <circle cx="5" cy="96" r="0.8" fill="#ffcb03" />
+              <circle cx="95" cy="96" r="0.8" fill="#ba1319" />
             </svg>
           </div>
 
@@ -61,7 +61,7 @@ const Menu = () => {
 
             {/* HORIZONTAL DIVIDER */}
             <div className="w-[90%] mx-auto mb-6">
-              <svg viewBox="0 0 1000 20" preserveAspectRatio="none" className="w-full h-3 stroke-navy stroke-[4px] fill-none opacity-80">
+              <svg viewBox="0 0 1000 20" preserveAspectRatio="none" className="w-full h-3 stroke-brand-red stroke-[4px] fill-none opacity-90">
                 <path d="M10,10 Q500,5 990,10" />
               </svg>
             </div>
@@ -88,9 +88,20 @@ const Menu = () => {
                     {column.items.map((item, idx) => (
                       <li key={idx} className="group cursor-pointer border-b border-navy/5 pb-3">
                         <div className="flex justify-between items-baseline gap-4">
-                          <span className="text-lg md:text-xl font-sans font-medium text-navy/80 group-hover:text-navy transition-all">
-                            {item.name}
-                          </span>
+                          <div className="flex items-center flex-wrap gap-2.5">
+                            <span className="text-lg md:text-xl font-sans font-medium text-navy/80 group-hover:text-brand-red transition-all duration-200">
+                              {item.name}
+                            </span>
+                            {item.badge && (
+                              <span className={`text-[9px] md:text-[10px] tracking-wider uppercase font-extrabold px-2 py-0.5 rounded-full select-none ${
+                                item.badge.includes('🏆') || item.badge.includes('✨')
+                                  ? 'bg-brand-yellow text-navy'
+                                  : 'bg-brand-red text-white'
+                              }`}>
+                                {item.badge}
+                              </span>
+                            )}
+                          </div>
                           <span className="text-base md:text-lg font-sans font-bold text-navy whitespace-nowrap">
                             {item.price}
                           </span>

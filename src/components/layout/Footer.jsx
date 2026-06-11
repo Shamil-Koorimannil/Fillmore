@@ -44,7 +44,7 @@ const Footer = () => {
 
             <h1 className="py-8 text-5xl md:text-7xl font-[900] tracking-[-0.05em] flex items-baseline leading-none font-sans">
               Fillmore
-              <span className="inline-block w-3 h-3 bg-[#002468] ml-2 mb-1"></span>
+              <span className="inline-block w-3 h-3 bg-brand-red ml-2 mb-1"></span>
             </h1>
 
             <CustomDashedLine />
@@ -52,9 +52,9 @@ const Footer = () => {
 
           {/* Navigation */}
           <nav className="flex gap-8 md:gap-10 mt-16 text-xl md:text-2xl ">
-            <a href="#menu" className="hover:opacity-70 transition-opacity">Menu</a>
-            <a href="#works" className="hover:opacity-70 transition-opacity">Gallery</a>
-            <a href="#contact" className="hover:opacity-70 transition-opacity">Contact Us</a>
+            <a href="#menu" className="hover:text-brand-red transition-colors">Menu</a>
+            <a href="#works" className="hover:text-brand-red transition-colors">Gallery</a>
+            <a href="#contact" className="hover:text-brand-red transition-colors">Contact Us</a>
           </nav>
 
           {/* Social Icons */}
@@ -65,7 +65,7 @@ const Footer = () => {
               href="https://www.instagram.com/fillmore_burgers?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
               target="_blank"
               rel="noopener noreferrer"
-              className="w-16 h-12 border-[4px] border-[#002468] flex items-center justify-center rounded-xl hover:bg-[#002468] hover:text-[#f4eedd] transition-colors cursor-pointer"
+              className="w-16 h-12 border-[4px] border-[#002468] flex items-center justify-center rounded-xl hover:bg-brand-red hover:border-brand-red hover:text-brand-yellow transition-all duration-300 cursor-pointer"
             >
               <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
                 <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />

@@ -10,6 +10,8 @@ export default {
         cream: "#FFFFFF",
         navy: "rgb(0, 36, 104)",
         accent: "#7e6d5e", // Supporting tone
+        'brand-red': '#ba1319',
+        'brand-yellow': '#ffcb03',
       },
       fontFamily: {
         serif: ['"Playfair Display"', 'Georgia', 'serif'],
