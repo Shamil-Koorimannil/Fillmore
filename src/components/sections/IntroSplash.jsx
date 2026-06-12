@@ -1,8 +1,25 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import heroVideo from '../../assets/videos/Fillmore hero video.mp4';
+import mobileVideo from '../../assets/videos/Fillmore mobile.mp4';
 
 const IntroSplash = ({ onFinish }) => {
   const [isVisible, setIsVisible] = useState(true);
+  const [videoSrc, setVideoSrc] = useState(() => {
+    if (typeof window !== 'undefined') {
+      return window.innerWidth < 768 ? mobileVideo : heroVideo;
+    }
+    return heroVideo;
+  });
+
+  useEffect(() => {
+    const handleResize = () => {
+      const isMobile = window.innerWidth < 768;
+      setVideoSrc(isMobile ? mobileVideo : heroVideo);
+    };
+
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   const handleVideoEnd = () => {
     setIsVisible(false);
@@ -18,7 +35,7 @@ const IntroSplash = ({ onFinish }) => {
       }`}
     >
       <video
-        src={heroVideo}
+        src={videoSrc}
         autoPlay
         muted
         playsInline
